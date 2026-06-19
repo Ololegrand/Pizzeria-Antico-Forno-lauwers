@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Antico Forno .Pizzera traditionnelle Artisanale feu de bois</title>
+</head>
+<link rel="stylesheet" href="../css/reserver-une-table.css">
+<link rel="stylesheet" href="../css/template-nav-footer.css">
+
+<body>
+    <!-- **NAVIGATION** -->
+    <nav>
+        <div class="logo-nav">
+            <h3> Antico Forno <br> <strong>Pizzeria traditionnelle</strong></h3>
+        </div>
+        <div class="nav">
+            <a href="../index.html">&nbsp;&nbsp;Acceuil&nbsp;&nbsp;</a>
+            <a href="../pages-nav/la-carte.html">&nbsp;&nbsp;La carte&nbsp;&nbsp;</a>
+            <a href="../pages-nav/pizza-sur-mesure.html">&nbsp;&nbsp;Sur-mesure&nbsp;&nbsp;</a>
+            <a href="../pages-nav/reserver-une-table.html" class="carte">&nbsp;&nbsp;Réserver&nbsp;&nbsp;</a>
+            <a href="../pages-nav/trouver.html">&nbsp;&nbsp;Nous trouver&nbsp;&nbsp;</a>
+        </div>
+    </nav>
+    <main>
+        <section class="hidden-bg">
+            <!-- /* HEADER */ -->
+            <section class="header">
+                <header>
+                    <video src="../video/fiesta.mp4" muted autoplay loop>
+                    </video>
+                    <h1>
+                        Réserver<br> <strong>Antico Forno</strong>
+                    </h1>
+                </header>
+            </section>
+
+            <!-- /* MAIN  */ -->
+
+            <section class="adresse2">
+                <h2>L' Antico Forno </h2>
+                <p><strong>Pizzeria traditionnelle</strong></p> <br>
+                <p>adresse: <br> 15 rue bidule <br> 65987 truc <br> Numéro de téléphone: 05 55555555</p>
+
+            </section>
+            <h2 class="resa-table">Réservations</h2>
+            <div class="resa">
+                <form action="donnees.php" method="post">
+                    <fieldset>
+                        <legend>
+                            résèrver une table
+                        </legend>
+                        <label for="name">A quel nom ? </label>
+                        <input type="text" id="name" name="surname" required>
+                        <label for="quantite">Combien de personnes</label>
+                        <input type="number" id="quantite" name="quantite" required>
+                        <label for="horaires">horaire</label>
+                        <input type="time" id="horaires" name="horaires" required>
+                        <label for="date">Date</label>
+                        <input type="date" name="date" id="date" required>
+                        <input type="submit" id="submit-resa-table" value="Réserver la table">
+                    </fieldset>
+                </form>
+                <form action="donnees.php" method="post">
+                    <fieldset>
+                        <legend>
+                            résèrver Samedi soir
+                        </legend>
+                        <label for="name1">A quel nom ? </label>
+                        <input type="text" id="name1" name="surname1" required>
+                        <label for="quantite1">Combien de personnes</label>
+                        <input type="number" id="quantite1" name="quantite1" required>
+                        <label for="horaires1">horaire</label>
+                        <input type="time" id="horaires1" name="horaires1" required>
+                        <label for="date1">Date</label>
+                        <input type="date" name="date1" id="date1" required>
+                        <input type="submit" id="submit-resa-soiree" value="Réserver pour Samedi">
+                    </fieldset>
+                </form>
+            </div>
+            <!-- **FOOTER**  -->
+
+            <footer>
+                <div class="logo-footer">
+                    <h3> Antico Forno <br> <strong>Pizzeria traditionnelle</strong></h3>
+                </div>
+                <div class="horaires">
+                    <h4> Horaires</h4>
+                    <P>Lundi :Fermé <br>
+                        Mardi :12h00-14h00 / 19h00-22h00 <br>
+                        Mercredi :12h00-14h00 / 19h00-22h00 <br>
+                        Jeudi :12h00-14h00 / 19h00-22h00 <br>
+                        Vendredi :12h00-14h00 / 19h00-22h00 <br>
+                        Samedi :12h00-4h00 / 19h00-22h00 <br>
+                        Dimanche :Fermé
+                    </P>
+                </div>
+                <div class="adresse">
+                    <h4>Adresse</h4>
+                    <p>Lorem ipsum dolor sit amet<br> consectetur adipisicing elit. Iusto <br> obcaecati esse autem
+                        deserunt
+                        <br> molestiae
+                    </p>
+                </div>
+                <div class="liens">
+                    <h4>Nous rejoindre</h4>
+                    <div id="liens"> <a href="#"><img src="../images/facebook_icon-icons.com_53612.png"
+                                alt="logo-FB"></a>
+                        <a href="#"><img src="../images/instagram_icon-icons.com_53610.png" alt="logo-instagram"></a>
+                        <a href="#"><img src="../images/twitter_icon-icons.com_53611.png" alt="logo-twitter"></a>
+                        <a href="#"><img src="../images/youtube_socialnetwork_19998.png"></a>
+                    </div>
+                </div>
+            </footer>
+            <section class="copyright">
+                <p>Copyright © 2026 Antico Forno pizza traditionnelle</p>
+
+                <p> Site web créé par <a href="#">Laurent Lauwers</a> </p>
+            </section>
+        </section>
+    </main>
+</body>
+
+</html>
